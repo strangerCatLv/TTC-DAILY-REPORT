@@ -18,16 +18,16 @@ from openpyxl.utils import get_column_letter
 
 WIB = datetime.timezone(datetime.timedelta(hours=7))
 
-TB_URL = os.getenv("TB_URL", "https://telkomsel.solu.co.id")
-TB_USERNAME = os.getenv("TB_USERNAME", "admin.pdu@gmail.com")
-TB_PASSWORD = os.getenv("TB_PASSWORD", "6sYzfuqHdmsrZqpfsa7P")
+TB_URL = os.getenv("TB_URL", "xxx")
+TB_USERNAME = os.getenv("TB_USERNAME", "xxx")
+TB_PASSWORD = os.getenv("TB_PASSWORD", "xxx")
 
 DEVICE_PROFILES = [
-    {"id": "3ece1520-96bb-11f1-bf07-8f54da64c4d6", "sheet_name": "RACK-01", "key": "rPDU2DeviceStatusEnergy"},
-    {"id": "ae7a7010-9aaf-11f1-b63f-8f54da64c4d6", "sheet_name": "RACK-02", "key": "rPDU2DeviceStatusEnergy"},
-    {"id": "195298a0-745d-11f1-944e-5565d73ed207", "sheet_name": "TEMP HUM", "key": "temp"},
-    {"id": "24a7d040-96e9-11f1-b63f-8f54da64c4d6", "sheet_name": "DOOR FRONT", "key": "door_front"},
-    {"id": "59fac8b0-96e9-11f1-b63f-8f54da64c4d6", "sheet_name": "DOOR BACK", "key": "door_back"},
+    {"id": "xxx", "sheet_name": "RACK-01", "key": "rPDU2DeviceStatusEnergy"},
+    {"id": "xxx", "sheet_name": "RACK-02", "key": "rPDU2DeviceStatusEnergy"},
+    {"id": "xxx", "sheet_name": "TEMP HUM", "key": "temp"},
+    {"id": "xxx", "sheet_name": "DOOR FRONT", "key": "door_front"},
+    {"id": "xx", "sheet_name": "DOOR BACK", "key": "door_back"},
 ]
 
 MAX_WORKERS = 8
@@ -35,12 +35,12 @@ MAX_WORKERS = 8
 # Google Drive config (OAuth 2.0)
 GOOGLE_OAUTH_CLIENT_FILE = os.getenv("GOOGLE_OAUTH_CLIENT_FILE", "credentials.json")
 GOOGLE_TOKEN_FILE = os.getenv("GOOGLE_TOKEN_FILE", "token.json")
-DRIVE_FOLDER_ID = os.getenv("DRIVE_FOLDER_ID", "12mycT-Ax2vf1SKNinwzK7JBcbJpz6QDs")
+DRIVE_FOLDER_ID = os.getenv("DRIVE_FOLDER_ID", "xxx")
 DRIVE_SCOPES = ["https://www.googleapis.com/auth/drive.file"]
 
 # Jadwal otomatis harian (WIB)
 SCHEDULE_HOUR = 8
-SCHEDULE_MINUTE = 30
+SCHEDULE_MINUTE = 0
 
 # Threshold status
 ONLINE_MAX_SECONDS = 120    # 0 detik - 2 menit = ONLINE
